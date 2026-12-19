@@ -24,7 +24,7 @@ document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',(
 <style>.bookimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}</style>
 <script>
 const IMAGES={
-"Aab-e-hayaat":"aab e hayaat.jpg"
+"Aab-e-hayaat":"aab-e-hayaat.jpg"
 };
 function addImgs(){document.querySelectorAll('.card').forEach(c=>{const t=c.querySelector('h3').textContent;const cv=c.querySelector('.fakecover');if(IMAGES[t]&&cv&&!cv.querySelector('.bookimg')){const i=document.createElement('img');i.className='bookimg';i.src=IMAGES[t];i.alt=t;i.onerror=()=>i.remove();cv.prepend(i);}})}
 addImgs();
